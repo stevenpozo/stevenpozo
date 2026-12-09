@@ -13,7 +13,7 @@ analizo el problema, levanto requerimientos, desarrollo y despliego.
 
 </div>
 
-<img src="t-propios.svg" width="100%" alt="Desarrollo completo" />
+<img src="t-propios.svg" width="100%" alt="Desarrollo completo en Allphasoft" />
 
 <a href="https://dev-north.vercel.app"><img src="north.svg" width="100%" alt="North Encuestas" /></a>
 
