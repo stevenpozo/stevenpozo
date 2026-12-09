@@ -31,7 +31,7 @@ analizo el problema, levanto requerimientos, desarrollo y despliego.
 
 <img src="t-stack-t.svg" width="100%" alt="Mi stack" />
 
-<img src="stack.svg" width="100%" alt="JavaScript, TypeScript, React, React Native, Java, Spring Boot, .NET, PostgreSQL, SQL Server, MySQL, BigQuery, Google Cloud y Docker" />
+<img src="stack.svg" width="100%" alt="JavaScript, TypeScript, React, Next.js, React Native, Java, Spring Boot, .NET, PostgreSQL, SQL Server, MySQL, BigQuery, Google Cloud, AWS, Docker, Vercel y GitHub" />
 
 <img src="t-ahora.svg" width="100%" alt="Ahora" />
 
