@@ -24,7 +24,7 @@ analizo el problema, levanto requerimientos, desarrollo y despliego.
 <img src="t-equipo.svg" width="100%" alt="Colaboraciones" />
 
 <a href="https://cieb.ec"><img src="cieb.svg" width="49%" alt="CIEB" /></a>
-<img src="menu.svg" width="49%" alt="Menu Tickets" />
+<a href="https://menu-ticket-dev.allpasoft.com"><img src="menu.svg" width="49%" alt="Menu Tickets" /></a>
 
 <a href="https://sys.comunaec.com/auth/signin"><img src="erp.svg" width="49%" alt="Fundación Comuna ERP" /></a>
 <a href="https://dev.ecuainnbotas.com.ec"><img src="ecua.svg" width="49%" alt="Ecua Inn Botas" /></a>
