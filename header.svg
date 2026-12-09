@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='840' height='180' viewBox='0 0 840 180'><style></style><rect x='1' y='1' width='838' height='178' rx='14' fill='#0d1117' stroke='#30363d'/>
+<clipPath id='c'><rect x='274.8' y='30' width='290.4' height='70'><animate attributeName='width' values='0.0;26.4;52.8;79.2;105.6;132.0;158.4;184.8;211.2;237.6;264.0;290.4;290.4;290.4;290.4;290.4;290.4;290.4;290.4;290.4;290.4;290.4' dur='6s' calcMode='discrete' repeatCount='indefinite'/></rect></clipPath>
+<text x='274.8' y='82' font-family='SFMono-Regular,Consolas,Menlo,monospace' font-size='44' font-weight='600' fill='#e6edf3' textLength='290.4' lengthAdjust='spacingAndGlyphs' clip-path='url(#c)'>Steven Pozo</text>
+<rect x='568.2' y='45' width='4' height='44' fill='#2dd4bf'><animate attributeName='x' values='277.8;304.2;330.6;357.0;383.4;409.8;436.2;462.6;489.0;515.4;541.8;568.2;568.2;568.2;568.2;568.2;568.2;568.2;568.2;568.2;568.2;568.2' dur='6s' calcMode='discrete' repeatCount='indefinite'/></rect>
+<text x='420' y='132' text-anchor='middle' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='20' fill='#8b949e'>Ingeniero de Software · Ecuador</text></svg>
