@@ -28,7 +28,7 @@ analizo el problema, levanto requerimientos, desarrollo y despliego.
 | Proyecto | Mi aporte |
 |---|---|
 | [**CIEB**](https://cieb.ec) · eventos artísticos, pagos y reservas | Corrección de errores y módulo de control del estado de los asientos |
-| **Menu Ticket** · menús y pedidos entre caterings y empresas | Desarrollo backend y frontend web |
+| [**Menu Ticket**](https://menu-ticket-dev.allpasoft.com)· menús y pedidos entre caterings y empresas | Desarrollo backend y frontend web |
 | [**Fundación Comuna ERP**](https://sys.comunaec.com/auth/signin) · gestión administrativa | Funcionalidades en su app móvil |
 | [**EcuainBotas**](https://dev.ecuainnbotas.com.ec) · en QA | Refactorización del diseño web (frontend) |
 | [**Sacos Gallardo**](https://www.sacosgallardo.com.ec) · sacos y telas de polipropileno | Participación en su landing page |
