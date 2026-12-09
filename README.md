@@ -27,7 +27,7 @@ analizo el problema, levanto requerimientos, desarrollo y despliego.
 <a href="https://menu-ticket-dev.allpasoft.com"><img src="menu.svg" width="49%" alt="Menu Tickets" /></a>
 
 <a href="https://sys.comunaec.com/auth/signin"><img src="erp.svg" width="49%" alt="Fundación Comuna ERP" /></a>
-<a href="https://dev.ecuainnbotas.com.ec"><img src="ecua.svg" width="49%" alt="Ecua Inn Botas" /></a>
+<a href="https://dev.ecuainnbotas.com.ec"><img src="ecua.svg" width="49%" alt="EcuainnBotas" /></a>
 
 <img src="t-stack-t.svg" width="100%" alt="Mi stack" />
 
