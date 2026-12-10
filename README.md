@@ -17,7 +17,7 @@ analizo el problema, levanto requerimientos, desarrollo y despliego.
 
 <img src="t-propios.svg" width="100%" alt="Desarrollo completo en Allphasoft" />
 
-<a href="https://dev-north.vercel.app"><img src="north.svg" width="100%" alt="North Encuestas" /></a>
+<a href="https://dev.northencuestas.com/"><img src="north.svg" width="100%" alt="North Encuestas" /></a>
 
 <a href="https://e-learning.comunaec.com/auth/signin"><img src="elearning.svg" width="100%" alt="Comuna E-learning" /></a>
 
