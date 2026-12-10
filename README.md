@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="foto.svg" width="180" alt="Foto de Steven Pozo" />
+
 <img src="header.svg" width="100%" alt="Steven Pozo, Ingeniero de Software" />
 
 <a href="https://www.linkedin.com/in/steven-pozo-046a32267/"><img src="linkedin.svg" height="40" alt="LinkedIn" /></a>
