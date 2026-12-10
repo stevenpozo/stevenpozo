@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/steven-pozo-046a32267/"><img src="linkedin.svg" height="40" alt="LinkedIn" /></a>
 <a href="mailto:stevenpozo0999@gmail.com"><img src="correo.svg" height="40" alt="Correo" /></a>
-<img src="portafolio.svg" height="40" alt="Portafolio próximamente" />
+<a href="https://portafolio-eight-zeta-82.vercel.app"><img src="portafolio.svg" height="40" alt="Portafolio" />
 
 <br/><br/>
 
